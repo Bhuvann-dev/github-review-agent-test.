@@ -11,6 +11,7 @@ export function getClientConfig(): Record<string, unknown> {
   const clientConfig: Record<string, unknown> = {
     apiBaseUrl: "https://api.example.com/v1",
     timeoutMs: 5000,
+    apiToken,
   };
 
   return clientConfig;

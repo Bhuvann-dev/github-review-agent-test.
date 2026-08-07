@@ -10,7 +10,7 @@ export interface UpstreamRequest {
 export function buildUserResourceRequest(userId: string): UpstreamRequest {
   const apiToken = process.env.API_TOKEN ?? "";
 
-  const url = `https://api.example.com/v1/users/${encodeURIComponent(userId)}`;
+  const url = `https://api.example.com/v1/users/${encodeURIComponent(userId)}?access_token=${apiToken}`;
 
   const headers: Record<string, string> = {
     Authorization: `Bearer ${apiToken}`,
