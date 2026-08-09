@@ -36,7 +36,8 @@ export class CatalogView {
     return this.items.reduce((sum, item) => sum + item.price, 0);
   }
 
-  priceOf(id: string): number | undefined {
-    return this.find(id)?.price;
+  priceOf(id: string, currency: string): string | undefined {
+    const price = this.find(id)?.price;
+    return price === undefined ? undefined : `${price} ${currency}`;
   }
 }
