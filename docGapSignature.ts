@@ -4,6 +4,6 @@
  * @param name - The name of the user to greet.
  * @returns A friendly greeting string.
  */
-export function buildGreeting(name: string): string {
-  return `Hello, ${name}!`;
+export function buildGreeting(name: string, greeting: string): string {
+  return `${greeting}, ${name}!`;
 }
